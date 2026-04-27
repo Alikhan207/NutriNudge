@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+supabase==2.25.0
+python-dotenv
+pydantic
+scikit-learn
+numpy
